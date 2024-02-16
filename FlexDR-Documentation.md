@@ -12,7 +12,7 @@ Meters refer to the smart meters involved in the energy community. These smart m
 
 ### ML Models
 ML model refers to the clustering algorithm used to detect the load profiles of the smart meters involved in the energy community within I-NERGY UC7.\
-ML models contain all the information regarding the algorithm and its configuration used for clustering (e.g. kmeans, 14 clusters, euclidean distance) \ as well as the identified clusters in form of load curves. The ML model is tracked within I-NERGY MLflow instance, and is deployed as a service. \
+ML models contain all the information regarding the algorithm and its configuration used for clustering (e.g. kmeans, 14 clusters, euclidean distance) \ as well as the identified clusters in form of load curves. The ML model is tracked within I-NERGY MLflow instance, and is deployed as a service. \ 
 ML model is registered via the API within FlexDR backend and MongoDB instance.
 
 ### Load profiles
